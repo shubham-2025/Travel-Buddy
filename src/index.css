@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  
+  --color-natural-base: #FCF9F5; /* Warm Sand / Off-white */
+  --color-natural-text: #1A1A1A; /* Charcoal */
+  --color-natural-muted: #6B7280;
+  --color-natural-accent: #E37222; /* Saffron/Burnt Orange */
+  --color-natural-accent-hover: #C65F1B;
+  --color-natural-border: #E5E7EB;
+  --color-natural-secondary: #2D4739; /* Deep Green */
+  --color-natural-gold: #D4AF37; /* Subtle Gold */
+  
+  --shadow-natural: 0 10px 40px -15px rgba(26, 26, 26, 0.12);
+}
+
+@layer base {
+  body {
+    @apply bg-natural-base text-natural-text font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
